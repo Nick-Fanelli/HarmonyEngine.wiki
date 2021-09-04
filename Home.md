@@ -1,1 +1,1 @@
-Welcome to the HarmonyEngine wiki!
+# [Click Here](https://nickfanelli.gitbook.io/harmony-documentation/) to go to the Harmony Engine Documentation!
